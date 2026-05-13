@@ -1,0 +1,8 @@
+.idea
+target
+*.iml
+node_modules
+dist
+.claude
+.mcp.json
+test
